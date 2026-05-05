@@ -10,6 +10,7 @@ using DivisasLat.Sdk.Builder;
 using DivisasLat.Sdk.Cache;
 using DivisasLat.Sdk.Exceptions;
 using DivisasLat.Sdk.Models;
+using DivisasLat.Sdk.Enums;
 
 namespace DivisasLat.Sdk;
 
@@ -50,11 +51,24 @@ public class DivisasClient
         _cache = new MemoryCache(options.CacheTtl);
     }
 
-    public QueryBuilder Query() => new QueryBuilder(this);
-
-    internal async Task<T> RequestAsync<T>(string endpoint, Dictionary<string, string> queryParams, CancellationToken cancellationToken)
+    public QueryBuilder Query()
     {
-        var queryString = string.Join("&", queryParams.Select(kvp => $"{Uri.EscapeDataString(kvp.Key)}={Uri.EscapeDataString(kvp.Value)}"));
+        return new QueryBuilder(this);
+    }
+
+    public Task<IEnumerable<CountryResponse>> GetCountriesAsync(CancellationToken cancellationToken = default)
+    {
+        return RequestAsync<IEnumerable<CountryResponse>>("countries", null, cancellationToken);
+    }
+
+    public Task<IEnumerable<string>> GetCurrenciesAsync(Country country, CancellationToken cancellationToken = default)
+    {
+        return RequestAsync<IEnumerable<string>>($"{country.ToCode()}/currencies", null, cancellationToken);
+    }
+
+    internal async Task<T> RequestAsync<T>(string endpoint, Dictionary<string, string> queryParams = null, CancellationToken cancellationToken = default)
+    {
+        var queryString = queryParams != null ? string.Join("&", queryParams.Select(kvp => $"{Uri.EscapeDataString(kvp.Key)}={Uri.EscapeDataString(kvp.Value)}")) : string.Empty;
         var url = string.IsNullOrWhiteSpace(queryString) ? endpoint : $"{endpoint}?{queryString}";
 
         if (_cache.TryGet<T>(url, out var cachedData) && cachedData != null)
