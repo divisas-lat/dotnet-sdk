@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DivisasLat.Sdk\DivisasLat.Sdk.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>divisas</ToolCommandName>
+    <PackageOutputPath>./nupkg</PackageOutputPath>
+    <PackageId>DivisasLat.Cli</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Divisas.lat</Authors>
+    <Description>Herramienta CLI para interactuar con Divisas.lat</Description>
+  </PropertyGroup>
+
+</Project>

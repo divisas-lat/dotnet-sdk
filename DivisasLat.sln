@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DivisasLat.Sdk", "DivisasLat.Sdk\DivisasLat.Sdk.csproj", "{619C38D7-575C-46CB-8AA2-D00DEF407A15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DivisasLat.Cli", "DivisasLat.Cli\DivisasLat.Cli.csproj", "{011B4303-1AD9-4AD2-98AE-B52E7ACCE255}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DivisasLat.Tests", "DivisasLat.Tests\DivisasLat.Tests.csproj", "{AE653053-49E2-4404-9493-66D74FBA9F74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{619C38D7-575C-46CB-8AA2-D00DEF407A15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{619C38D7-575C-46CB-8AA2-D00DEF407A15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{619C38D7-575C-46CB-8AA2-D00DEF407A15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{619C38D7-575C-46CB-8AA2-D00DEF407A15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{011B4303-1AD9-4AD2-98AE-B52E7ACCE255}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{011B4303-1AD9-4AD2-98AE-B52E7ACCE255}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{011B4303-1AD9-4AD2-98AE-B52E7ACCE255}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{011B4303-1AD9-4AD2-98AE-B52E7ACCE255}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE653053-49E2-4404-9493-66D74FBA9F74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE653053-49E2-4404-9493-66D74FBA9F74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE653053-49E2-4404-9493-66D74FBA9F74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE653053-49E2-4404-9493-66D74FBA9F74}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

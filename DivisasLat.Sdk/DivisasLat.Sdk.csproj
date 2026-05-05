@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>DivisasLat.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Divisas.lat</Authors>
+    <Description>SDK Oficial de Divisas.lat para .NET</Description>
+    <PackageProjectUrl>https://github.com/divisas-lat/dotnet-sdk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/divisas-lat/dotnet-sdk.git</RepositoryUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>
